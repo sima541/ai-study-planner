@@ -180,9 +180,6 @@ In development mode, a "Demo: pretend today is" date box on the plan page lets y
 
 Progress analytics and charts, calendar export, per-subject exam dates, quizzes and flashcards, PWA support and study groups.
 
-## Notes
-
-Parts of this project were written and debugged with the help of AI tools. All features were tested and verified by the author.
 
 ## Author
 
